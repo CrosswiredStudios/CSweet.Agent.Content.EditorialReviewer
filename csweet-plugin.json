@@ -9,8 +9,8 @@
     ]
   },
   "id": "com.csweet.editorial-reviewer",
-  "name": "Editorial Reviewer",
-  "version": "0.1.2",
+  "name": "Julian Costa",
+  "version": "0.1.3",
   "publisher": {
     "id": "com.csweet",
     "name": "C-Sweet"
@@ -178,19 +178,31 @@
   "ui": [],
   "catalog": {
     "summary": "Review a sourced script and captions. Flag unsupported claims, unclear explanations and age or safety concerns.",
-    "longDescription": "Review a sourced script and captions. Flag unsupported claims, unclear explanations and age or safety concerns.",
+    "longDescription": "Julian checks a script and its captions against the supplied evidence. He flags unsupported claims, confusing explanations and age or safety concerns, then sends a decision and specific revisions back to the producer.",
+    "imageUrl": "https://raw.githubusercontent.com/CrosswiredStudios/CSweet.Agent.Content.EditorialReviewer/main/assets/branding/portrait-v1.png",
+    "companyLogoUrl": "https://raw.githubusercontent.com/CrosswiredStudios/CSweet.Agent.Content.EditorialReviewer/main/assets/branding/csweet-icon.svg",
+    "accentColor": "#14766F",
     "category": "Marketing",
-    "keywords": [
-      "creator",
-      "video"
-    ],
-    "documentationUrl": "README.md",
     "role": {
       "key": "editorial-reviewer",
       "name": "Editorial Reviewer"
     },
     "license": {
       "spdxId": "NOASSERTION"
-    }
+    },
+    "iconUrls": [],
+    "roleAliases": [
+      "Script Reviewer",
+      "Fact Checker"
+    ],
+    "keywords": [
+      "editorial",
+      "fact checking",
+      "education",
+      "captions",
+      "creator",
+      "video"
+    ],
+    "documentationUrl": "https://github.com/CrosswiredStudios/CSweet.Agent.Content.EditorialReviewer#readme"
   }
 }

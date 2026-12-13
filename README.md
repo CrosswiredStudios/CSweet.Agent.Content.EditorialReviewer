@@ -1,5 +1,7 @@
 # Editorial Reviewer
 
+**Julian Costa** · [C-Sweet agent release](https://github.com/CrosswiredStudios/CSweet.Agent.Content.EditorialReviewer/releases/latest)
+
 Independent agent for sourced short-form lessons. Configure the reasoning provider and model, grant the manifest's tracked work permissions, and hire the agent under a unique employee name. In the producer conversation use `Review CODE | employee name`. The reviewer only evaluates a tracked, scoped packet from another employee. Direct chat explains how to request a review.
 
 A compatible producer shares a packet starting with `Editorial review v1` on its own line followed by the board including source notes and audience captions. The 4,000-character maximum matches tracked delegation. The agent evaluates the claims against the supplied evidence, visual directions, age appropriateness and safety. It cannot fetch the source or inspect the final media. A human must verify both.
