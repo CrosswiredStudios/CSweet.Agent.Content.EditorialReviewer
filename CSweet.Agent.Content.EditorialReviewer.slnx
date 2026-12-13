@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/CSweet.Agent.Content.EditorialReviewer/CSweet.Agent.Content.EditorialReviewer.csproj" />
+  <Project Path="tests/CSweet.Agent.Content.EditorialReviewer.Tests/CSweet.Agent.Content.EditorialReviewer.Tests.csproj" />
+</Solution>
