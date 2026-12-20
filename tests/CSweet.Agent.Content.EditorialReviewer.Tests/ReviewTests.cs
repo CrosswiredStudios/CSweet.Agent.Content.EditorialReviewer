@@ -41,6 +41,9 @@ public sealed class ReviewTests
         var decision=Assert.Single(responses);
         Assert.Equal(valid?"Accepted":"Declined",decision.Disposition);
         Assert.Equal(d.Id,decision.DelegationId);
+        if (!valid)
+            foreach (var requirement in new[] { "4000", "Editorial review v1", "Source · https://", "YouTube ·", "TikTok ·", "SHA-256", "clear or revise", "500" })
+                Assert.Contains(requirement,decision.Summary);
     }
 
     [Fact]

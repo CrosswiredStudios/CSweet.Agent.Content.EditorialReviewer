@@ -9,3 +9,5 @@ A compatible producer shares a packet starting with `Editorial review v1` on its
 The model authors a verdict and reason. Code binds the finding to the assignment and SHA-256 of the exact instruction. A completed chat turn must contain the persisted report before work can complete. Both verdicts complete the review job. Only a clear verdict permits production. The producer checks the actual completed update on Show. Malformed output after one correction requires revision.
 
 Run `dotnet test -c Release --filter Category=AgentHarness` for public callback tests. The C-Sweet creator workflow suite exercises real turn leasing, restart and revision checks. Deploy only via a reviewed release.
+
+[Version 0.1.4](releases/0.1.4.md) · The guide and declined requests describe the accepted source and caption labels, packet limit and exact script-bound reply format.
