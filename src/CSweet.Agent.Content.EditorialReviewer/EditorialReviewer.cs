@@ -9,11 +9,17 @@ namespace CSweet.Agent.Content.EditorialReviewer;
 public sealed class EditorialReviewer : CSweetAgentBase
 {
     public override string AgentId => "com.csweet.editorial-reviewer";
-    public override string Version => "0.1.3";
-    private const string Guide = "Ask the producer to send me a sourced lesson with Review CODE | my exact employee name. My findings are advisory. A human still checks the source and the completed video.";
+    public override string Version => "0.1.4";
+    private const string Guide = "Ask the producer to send me a sourced lesson with Review CODE | my exact employee name. My findings are advisory. A human still checks the source and the completed video. " + PacketGuide;
     private const string Prefix = "Editorial review v1\n";
     private sealed record Finding(string Verdict, string Reason);
     internal Func<IChatClient>? Model { get; init; }
+
+    private const string PacketGuide = "Send a tracked instruction of at most 4000 characters. " +
+        "Start with Editorial review v1 followed by LF. Include a line starting with Source · https://, " +
+        "the supporting notes and captions labeled YouTube · and TikTok · (one space after each dot). " +
+        "I return Editorial v1, the lowercase SHA-256 of the exact UTF-8 instruction and clear or revise, " +
+        "separated by spaces, followed by LF and one reason of at most 500 characters.";
 
     protected override AgentConfigurationBuilder Configure(AgentConfigurationBuilder builder) => builder
         .LlmProvider("llmProviderId", "Reasoning service", required:true)
@@ -50,7 +56,7 @@ public sealed class EditorialReviewer : CSweetAgentBase
     public override Task<DelegationResponse> HandleDelegationReceivedAsync(DelegationSnapshot d,
         AgentRuntimeContext context,CancellationToken token) => Task.FromResult<DelegationResponse>(
             Valid(d,context) ? new DelegationResponse.Acceptance("I will check the lesson against the supplied notes and both audience scripts.")
-            : new DelegationResponse.Decline("Send an editorial review packet with a source, notes and both captions."));
+            : new DelegationResponse.Decline(PacketGuide));
 
     public override async Task HandleDelegationExecutionAsync(DelegationSnapshot d,
         CommunicationMessageReceivedEvent msg,AgentEventEnvelope envelope,AgentRuntimeContext context,CancellationToken token)
