@@ -9,7 +9,7 @@ namespace CSweet.Agent.Content.EditorialReviewer;
 public sealed class EditorialReviewer : CSweetAgentBase
 {
     public override string AgentId => "com.csweet.editorial-reviewer";
-    public override string Version => "0.1.4";
+    public override string Version => "0.2.0";
     private const string Guide = "Ask the producer to send me a sourced lesson with Review CODE | my exact employee name. My findings are advisory. A human still checks the source and the completed video. " + PacketGuide;
     private const string Prefix = "Editorial review v1\n";
     private sealed record Finding(string Verdict, string Reason);

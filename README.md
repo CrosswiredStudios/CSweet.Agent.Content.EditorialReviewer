@@ -1,5 +1,7 @@
 # Editorial Reviewer
 
+[Version 0.2.0](releases/0.2.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 **Julian Costa** · [C-Sweet agent release](https://github.com/CrosswiredStudios/CSweet.Agent.Content.EditorialReviewer/releases/latest)
 
 Independent agent for sourced short-form lessons. Configure the reasoning provider and model, grant the manifest's tracked work permissions, and hire the agent under a unique employee name. In the producer conversation use `Review CODE | employee name`. The reviewer only evaluates a tracked, scoped packet from another employee. Direct chat explains how to request a review.
